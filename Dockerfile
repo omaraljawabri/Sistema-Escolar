@@ -12,6 +12,8 @@ RUN --mount=type=cache,target=/root/.m2 ./mvnw -B -q package -DskipTests \
 FROM eclipse-temurin:21-jre-alpine
 WORKDIR /app
 
+RUN apk upgrade --no-cache
+
 RUN addgroup -S app && adduser -S app -G app
 
 COPY --from=build /workspace/extracted/dependencies/ ./
