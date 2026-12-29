@@ -7,7 +7,7 @@
 
 ## 💻 Tecnologias utilizadas
 - Java 21
-- Spring Boot 3.5
+- Spring Boot 4.2
 - Docker e Docker Compose
 - Maven (com Maven Wrapper)
 - PostgreSQL
