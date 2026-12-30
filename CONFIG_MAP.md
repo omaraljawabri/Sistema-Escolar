@@ -51,6 +51,7 @@ Observação: Outros arquivos dentro da pasta `src` também são ICs e devem ser
 | docker-compose.yml                                                          | Configuração de containers  do sistema                     | v1.0.0 |
 | pom.xml                                                                     | Arquivo de build Maven           com as dependências utilizadas pelo sistema                 | v1.0.0 |
 | sonarqube/docker-compose.yml                                                | Configuração do SonarQube via container            | v1.0.0 |
+| sonarqube/.env.example                                                      | Exemplo das variáveis de ambiente do SonarQube     | v1.1.0 |
 | src/main/java/com/sistema_escolar/infra/cors/CorsConfig.java                | Configuração de CORS a partir de variáveis de ambiente | v1.0.0 |
 | src/main/resources/db/migration/V1__schema_inicial.sql                      | Migration inicial do banco de dados (Flyway)     | v1.0.0 |
 | src/test/java/com/sistema_escolar/integration/AbstractIntegrationTest.java | Base dos testes de integração com Testcontainers | v1.0.0 |
