@@ -17,6 +17,8 @@ Este documento explica os workflows do GitHub Actions do projeto: o que cada um 
                                                   │
     git tag vX.Y.Z (em um commit da main) ──► imagem vX.Y.Z + SBOM + GitHub Release
 
+`Obs: os deploys no Render só são executados quando a variável de repositório DEPLOY_RENDER é igual a true. Sem ela, os jobs de deploy, o smoke test e o DAST são ignorados, e o restante do pipeline (análises, testes, build e publicação da imagem) segue normalmente`
+
 ## ⚙️ Workflow de CI/CD (`.github/workflows/ci-cd.yml`)
 
 Executado em pull requests e pushes para `homol` e `main`, e também manualmente pela aba *Actions* (`workflow_dispatch`).
@@ -103,6 +105,7 @@ Atualizações de versão **major** das dependências Maven e das imagens Docker
 
 ### Secrets e variáveis do repositório
 - `SONAR_TOKEN` (secret do repositório e secret do Dependabot): token do SonarQube Cloud
+- `DEPLOY_RENDER` (variável do repositório): `true` habilita os deploys em homologação e em produção. Qualquer outro valor, ou a ausência da variável, os mantém desativados
 
 ### Environments (Settings → Environments)
 | Environment | Secret | Variável | Proteção |
