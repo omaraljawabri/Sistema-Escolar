@@ -66,8 +66,8 @@ MAIL_SMTP_STARTTLS=false
 ### 🔐 Variáveis de ambiente
 - `PORT`: porta HTTP da aplicação (padrão: 8080)
 - `DB_URL`: URL JDBC do PostgreSQL (padrão: jdbc:postgresql://localhost:5432/sistema-escolar-db). No Docker Compose ela já é definida automaticamente
-- `DB_USERNAME`: usuário do banco de dados (padrão: postgres)
-- `DB_PASSWORD`: senha do banco de dados (padrão: postgres)
+- `DB_USERNAME`: usuário do banco de dados (obrigatória, sem valor padrão)
+- `DB_PASSWORD`: senha do banco de dados (obrigatória, sem valor padrão)
 - `AUTH_TOKEN_SECRET`: segredo utilizado para assinar os tokens JWT (obrigatória, sem valor padrão)
 - `AUTH_TOKEN_EXPIRATION_HOURS`: tempo de validade do token JWT, em horas (padrão: 2)
 - `APP_BASE_URL`: URL pública da API, utilizada nos links enviados por e-mail (padrão: http://localhost:8080)
